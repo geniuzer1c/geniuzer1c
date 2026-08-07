@@ -1,16 +1,79 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm g.e 👋</h1>
 
-<!--
-**geniuzer1c/geniuzer1c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Full-Stack Web Developer focused on building modern web applications.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Next.js • TypeScript • PostgreSQL • Prisma • Tailwind CSS
+
+</p>
+
+---
+
+## 🚀 About Me
+
+I'm passionate about creating modern, fast and user-friendly web applications.
+
+I enjoy building SaaS products, dashboards, automation tools and polished user interfaces with a focus on clean architecture and great user experience.
+
+---
+
+## 🛠 Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Prisma ORM
+- PostgreSQL
+- Auth.js
+- Vercel
+- Git & GitHub
+
+---
+
+## 📂 Featured Projects
+
+### 🚀 Linkova
+
+Modern Link-in-Bio platform with analytics and admin dashboard.
+
+**Tech Stack**
+
+- Next.js
+- TypeScript
+- PostgreSQL
+- Prisma
+- Auth.js
+
+🔗 https://linkova.app
+
+---
+
+### 📈 TradeJournal
+
+Modern trading journal designed for crypto traders.
+
+Features:
+
+- Trading Dashboard
+- Statistics
+- Analytics
+- Admin Panel
+
+---
+
+## 🎯 Currently
+
+- Building modern SaaS applications
+- Improving UI/UX
+- Looking for freelance opportunities
+
+---
+
+## 📫 Contact
+
+GitHub:
+https://github.com/geniuzer1c
